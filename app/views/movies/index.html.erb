@@ -17,7 +17,10 @@
     <% end %>
   </div>
   <div class="col-md-2">
-    <%# Part 1 here %>
+    <%= form_tag search_tmdb_movies_path, method: :get, class: 'd-flex' do %>
+    <%= text_field_tag :search_terms, params[:search_terms], placeholder: 'Search TMDb', class: 'form-control me-2' %>
+    <%= submit_tag 'Search', class: 'btn btn-warning' %>
+    <% end %>
   </div>
 
 </div>
